@@ -1,0 +1,2 @@
+Welcome to the reforma-legislativa wiki!
+Reforma legislativa es, un programa muy sencillo que pretende la actualización y comprensión de las normas legislativas modificadas por el legislador. Con él, podrás ponerte al día con los cambios legislativos en poco tiempo. Se creo como una forma de ayuda a la memorización de los textos comentados aunque como es lógico puede usarse en los cambios observados o que se puedan observar en cualquier tipo de estudio e investigación.
